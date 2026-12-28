@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Toon Sawah</string>
+    <string name="studio_tagline">Studio Animasi Native</string>
+    <string name="cd_play_pause">Putar atau jeda animasi</string>
+    <string name="cd_prev_scene">Adegan sebelumnya</string>
+    <string name="cd_next_scene">Adegan berikutnya</string>
+    <string name="cd_undo">Urungkan perubahan</string>
+    <string name="cd_redo">Ulangi perubahan</string>
+    <string name="cd_export_video">Ekspor video MP4</string>
+    <string name="cd_export_poster">Unduh poster PNG</string>
+    <string name="cd_aspect_ratio">Pilih rasio video</string>
+    <string name="cd_stage_preview">Pratinjau animasi langsung</string>
+    <string name="cd_pick_audio">Pilih file suara narasi</string>
+    <string name="cd_pick_bg">Pilih latar foto</string>
+    <string name="cd_pick_sticker">Tambah stiker gambar</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="cd_duplicate">Gandakan</string>
+    <string name="cd_flip">Balik horizontal</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_share">Bagikan hasil</string>
+    <string name="cd_save">Simpan ke galeri</string>
+    <string name="nav_story">Cerita</string>
+    <string name="nav_scene">Adegan</string>
+    <string name="nav_cast">Tokoh</string>
+    <string name="nav_text">Teks</string>
+    <string name="nav_export">Lapisan</string>
+</resources>

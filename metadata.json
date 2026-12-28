@@ -1,0 +1,8 @@
+{
+  "name": "Remix Toon Sawah",
+  "description": "Studio animasi kartun 2D/3D native berbasis Jetpack Compose dengan 140+ karakter, 240+ latar, generator narasi, editor adegan, dan ekspor video MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
